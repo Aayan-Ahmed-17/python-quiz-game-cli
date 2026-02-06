@@ -29,4 +29,22 @@ The game presents multiple-choice questions, validates user input, and tracks th
 ---
 
 ## 📂 Project Structure
+python-quiz-game-cli/
+│
+├── quiz_game.py
+└── README.md
+
+---
+
+## ▶️ How to Run the Project
+
+1. Ensure Python is installed
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/aayan-ahmed-17/python-quiz-game-cli.git
+3. Navigate to the project folder:
+    cd python-quiz-game-cli
+4. Run the quiz:
+    python quiz_game.py
+
 
