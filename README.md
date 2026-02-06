@@ -28,11 +28,12 @@ The game presents multiple-choice questions, validates user input, and tracks th
 
 ---
 
-## 📂 Project Structure
-python-quiz-game-cli/
-│
-├── quiz_game.py
-└── README.md
+## Project Structure
+
+This project follows a simple structure suitable for a command-line based application:
+
+* `quiz_game.py`: Main script that runs the quiz game.
+* `README.md`: Project documentation.
 
 ---
 
